@@ -1,0 +1,15 @@
+D:\School Project\InsightBaseAI\src\main\java\com\example\insightbaseai\controller\AdminController.java
+D:\School Project\InsightBaseAI\src\main\java\com\example\insightbaseai\controller\ChatController.java
+D:\School Project\InsightBaseAI\src\main\java\com\example\insightbaseai\controller\MainController.java
+D:\School Project\InsightBaseAI\src\main\java\com\example\insightbaseai\controller\SearchController.java
+D:\School Project\InsightBaseAI\src\main\java\com\example\insightbaseai\controller\SettingsController.java
+D:\School Project\InsightBaseAI\src\main\java\com\example\insightbaseai\MainApp.java
+D:\School Project\InsightBaseAI\src\main\java\com\example\insightbaseai\model\ChatMessage.java
+D:\School Project\InsightBaseAI\src\main\java\com\example\insightbaseai\model\DocumentEntry.java
+D:\School Project\InsightBaseAI\src\main\java\com\example\insightbaseai\model\KnowledgeBase.java
+D:\School Project\InsightBaseAI\src\main\java\com\example\insightbaseai\service\AIService.java
+D:\School Project\InsightBaseAI\src\main\java\com\example\insightbaseai\util\ConfigurationManager.java
+D:\School Project\InsightBaseAI\src\main\java\com\example\insightbaseai\util\ErrorHandler.java
+D:\School Project\InsightBaseAI\src\main\java\com\example\insightbaseai\util\FileUtils.java
+D:\School Project\InsightBaseAI\src\main\java\com\example\insightbaseai\util\LoggerUtil.java
+D:\School Project\InsightBaseAI\src\main\java\com\example\insightbaseai\util\ValidationUtil.java
